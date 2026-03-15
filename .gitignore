@@ -1,0 +1,17 @@
+# Build directory
+build/
+
+# Object files
+*.o
+*.obj
+
+# Executables
+netscan
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
