@@ -25,5 +25,3 @@ Run the scanner with root privileges (required for raw sockets):
 sudo ./build/netscan -t <target_ip> -p <port_range>
 ```
 
-## License
-MIT
